@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-12-02T16:43:06.621Z",
+ "actualizado": "2026-12-03T18:44:20.257Z",
  "items": [
+  {
+   "titulo": "Milagro Week en Europa cambia de fecha",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0wakRNTEhtZUg5QXZmZGZTUkdlbFF0bE9ra21IdXZaU0d4M0gwMEN5cDNNSjRFRGJDcDlDZDdyNEIyaXkwU3preHpDUzltVG1EY2xaakUzWnoxTEhsYzVnNENQSFMycDE2QzFXR2xwMURCOGtyMGJ4T29n0gF_QVVfeXFMTVRfdHl6cnRpTnZSMV9XRmtMTlRKN1pMVUo2LXNnZGVBV05qODBIUlRzMXN6QkticjlhV3NVU19rYWwyZDNuN29lUGNJMGd4RjdONUNudTVqSXFfWEIyQm4yX3lmeEMwTkV5M1VzZ2ZOOGQxRXZtQVhTMUVDdkZqaw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-03T01:50:26.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Exclusivo | Milagro Week en Madrid cambia de fecha; De la Espriella se reunió con empresarios para promover inversión",
+   "url": "https://es-us.noticias.yahoo.com/exclusivo-milagro-week-madrid-cambia-015000656.html",
+   "fuente": "Yahoo Noticias en Español",
+   "fecha": "2026-12-02T17:50:00.000Z",
+   "imagen": ""
+  },
   {
    "titulo": "José Manuel Restrepo tuvo reunión con alto ejecutivo de EE. UU. y esto logró con la Milagro Week",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOEliS0gyYXpQS3dzMllEYlRYQmhUY0xNb0RoS1Q0YkcyUlVYdEtPVlJoX1VNeVo5X3l0dl95TmRsVnBhbHRVSldhdkZzVi1mUlExOUUtWmVjQ2prZzVtSGc1VlNQQk8yUnFsQVB3TWNaR01HOEs0eGdpZ055Qy1hUjdGWnpHRVVncWx2VG5JZWloSDVxS3NuSUN4dXFEeFc2UEcyOTc5Smwtb2JVYmlwQ3lmYzhBd0t3eDBSODZOVDQyMGRQT3ZlTDNYSzVPeFl3bmt2SXRKOUNaNzZoeE9GQjY1a9IB6AFBVV95cUxQd2xGdHE4S2h5cVU1eVhfelByckwwZFplSV9pQTJPNmhPMVplSzk0c3R0VkFGLXZCY25qdTRSOUctS21CX1dwcHlDUmF1X24xVGRSbUtDdi10X1FGZjV5cFJ1WGZtd2FKVjdsd09DenZXUDhabVBKT28tOUhRczhDNjhEZTNycERGMWQyR19ELVZRQ3hTYndoX0pmcUttclNWRUxZQk14QnQzZ2VwWUwxSHgwUDBWSVhyWUw3WllkQUxXWndwLV9NOThGbGxpUmx0QWpPdG9xTjd2cHB5cDAwZWxOWmJKeWll?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -1125,6 +1140,14 @@
    "imagen": "https://estrelladigital.com.co/wp-content/uploads/2026/11/milagro-week-inversiones-colombia.webp"
   },
   {
+   "titulo": "Colombia logra US$43.200 millones en promesas de inversión en Milagro Week, según Restrepo",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZURDZEdhWW81RTBoTnpETTQyc1ZwU29WamFkUFRxMzZvckxWNDF6VEE2aHRLRzd5Tlpucy1BUFFsRGROOENHdC1KYl9yTW1SekdyZmpRTU01bjZidzl0cndMbllXclJTay1XYnRxUzQ3NndkNllKS3A2cDFVQ0hFTHhKSDRpd2k1NFpSWENTamVITnl1RVZXWV9rWXNMVmpXR2dHX2pPTGwtZGJaaEZaUnllUDlRMHpWUU42QnY4RQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Bloomberg.com",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Estas han sido las alianzas realizadas por el Gobierno con empresas en la Milagro Week",
    "url": "https://www.elespectador.com/politica/alianzas-del-gobierno-de-la-espriella-con-empresas-en-la-milagro-week-las-lidera-restrepo/",
    "fuente": "El Espectador",
@@ -1907,30 +1930,6 @@
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPako1R2lLNWdRU0hfQnVLMFY0TnA4UTZpQ2JWbjg1dE14bDNYeDRTSEloeVVyLW9uVW9aTUlHeFNEeVpPbllwRjBGS05PMU04TXVHakVocDdtb3k1dDZpVGNiODU3S1Z0VUVDTGJmVnA0MWg5aUgwZ1ZTYXlxU0xPcUp5ZzVndEsyaDRxa1IxQVhQRVh1bXRMSzZiekdDT0pqUHd4dkVPQkFjdDVydWN1SFk2UnkyYTgyTkJUNlkybG1TRW9jNGpOMXNJclFoRVBPbC1iOFNFU1ZJc0Z0SzFJ0gHfAUFVX3lxTE5RZ05NYVUwbWRuajJyNHB1M2c2T3QxeUp3UnBVd01nNWFGS0RzM2JaYmNWZ01BckxxcFlGdUI1WmM1aDh2eDJDbG1FYmZyN1lPVUM5ZU9nTE44ODliXzVmRXhQWnJZWm9DU2hrLXJsM0lCdW1ob1hadjl4S0hTVXhFWXRtamoyWHVPM212NWNReE5kN2xqVFJKcGtBcVV5OWh3OVV4OXZPWmU5d04yeXR2dm0yOWxQdDhITHQyajR2ZHR2YkNOMUlDVVVULXd3MXNGRGlEYjZkZUhrc09ReG8?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "La FM",
    "fecha": "2026-11-16T23:12:56.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Presidente Abelardo de la Espriella inauguró oficialmente la ‘Milagro Week’ en Nueva York",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVVhyVElqUFlGX1NwS1BuSXVHMzZ2NjFRY0REQXBib1FCTHRaZVltZlJEaW1yX2w2NXdZVmYzUW1VZHV4czJwd1l2M1dONmgzX2tjWGo3V1RaVVRBeFZXc2RWNm5fWGFSNUZtdUZZQTVzRUhSQzVJS2gtWktURjE5LVdnSVQya2U5eXpBbWg1NWxLMk85cjQtVnFBUkRrM0hTamVwVGtvNlRVOXZhVWhWNWpRVWQ1aGEyS3lOc2hoa9IB0wFBVV95cUxOS1RwbXloLV9mTnoyTnoydjN1X203X0VxLTBuQ0xSU29yemFnZ19iSFBKX213R29BUlZ1cFJoUy1QUGlhVkF6emY2MjdsNjB3SkZJc1BXTWJ4VzdSNjB4Z1hiaHdJYldFWml2Z1BKZktaRF9QS0d5a1ZjS0ZKUmFqSVFCcXJDNkNqVU1TZmQwM2dGS1RqUzlfMm5yeWtOMVVkbXJKTnhsR2pkLWNSSUxzMmJQSVpPTWNsVnpjQWExWnZTOV9hSThsejl0TEFROVREWFdR?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-11-16T22:45:03.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Colombia está abierta a la inversión: el presidente Abelardo De la Espriella en la apertura de la Milagro Week",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHU3bE12bkJxM215WnZiX1N3cWxTR0lMdDVRTzNSTTFscy1wTDA3TVpLMF9iVGFOVTdRWVFIRV9pa3NyWGh0ajl3UmZYN3gwRzQwMUROeDhLZWM3OWNpZzlGRkFaT1pIYnNiSHE2cXlhN3RHWVYtckFuY0hCX08wdHBsejA4SU5WWmRLVlp1TWpkNmlLaTlxdVhWalQtSGN3Mm94d1JaZVBhQzFfQ1B0UlNfLW1RbFdQa054SUZ5alFfS2I5M2laQW1NQ2ZPb0dYQ2FRdk1xbWtLS3hFSy1Fa0RGb0xBVFNrdjFZ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "ELHERALDO.CO",
-   "fecha": "2026-11-16T22:40:57.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Milagro Week deja sus primeros negocios: Avianca y Plata comprometen US$3.340 millones",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOVBfc25oeG5lbU83YW9POEFFeFM0UGt5VW9EVVE5LXhsNkZqTnNUbEFjMnltclFaeUQ0OWM0YTlLUHJuVmNkb3dtQ29LbUxPaWZDM0x3Y29jWFZ6bWRfaGNlbFRhNXdtX0F6Y05Ga09maVdORWNEak1MVWZKYWM5TmJnd0oxdEQ3QWd5M0dBVGtCRHRYVEZBZHpRZEdUZGEzaDhRUkpaTXI0dnh5ZXhnYTBOVmoxVmM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "IFM Noticias",
-   "fecha": "2026-11-16T21:49:46.000Z",
    "imagen": "",
    "_intentado": true
   }
